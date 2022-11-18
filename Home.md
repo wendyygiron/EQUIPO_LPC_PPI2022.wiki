@@ -1,4 +1,4 @@
-![]
+
 ![lpc](https://user-images.githubusercontent.com/114438508/202711369-4a8d4101-3731-43ce-b260-a50d5f0b77a4.jpg)
  **[I.E.Lusitania Paz de Colombia](https://www.ielusitania.edu.co/index.php)**
 
